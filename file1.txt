@@ -1,1 +1,9 @@
-Utility functions are reusable pieces of code that perform a specific task. They help in reducing redundancy and improving code maintainability.
+Database Configuration
+Host: localhost
+Port: 5432
+User: admin
+Password: secure_pass_2026
+SSL: enabled
+Timeout: 30s
+Pool Size: 20
+Retry Policy: exponential_backoff
